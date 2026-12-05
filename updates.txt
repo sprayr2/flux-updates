@@ -1,4 +1,7 @@
 [ Team Fortress 2 ]
+# Dec 5
+* Added guard against voice data RCE
+
 # Nov 23
 * Added radar widget (Visuals->Misc)
 * Added copy & paste to color pickers
