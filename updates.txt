@@ -41,5 +41,5 @@
 
 
 [ Counter-Strike 2 ]
-# Dec 06
+# Dec 6
 * Initial Release
