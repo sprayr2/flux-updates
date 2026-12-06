@@ -40,12 +40,5 @@
 
 
 
-[ Counter-Strike ]
-
-
-
-[ Counter-Strike: Source ]
-
-
-
-[ Deadlock ]
+[ Counter-Strike 2 ]
+* Initial Release
