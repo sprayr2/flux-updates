@@ -1,4 +1,7 @@
 [ Team Fortress 2 ]
+# Dec 10
+* Fixed for last game update
+
 # Dec 5
 * Added guard against voice data RCE
 
