@@ -44,5 +44,23 @@
 
 
 [ Counter-Strike 2 ]
+# Dec 11
+* Added pixel surf, head surf and rise bug
+* Added edge bug
+* Added crouch jump
+* Added long jump / mini jump
+* Added rapid reload
+* Added player panel to the Players tab (avatar, IDs, rating, match stats, copy buttons)
+* Added premier rating change predictions (win / tie / loss)
+* Added scoreboard info pill (enemy money, rating changes)
+* Added match accept countdown with cancel
+* Added revealers (Misc): money and ban messages with the real ban length
+* Added event logging (Logging > Log events) with print to chat / console
+* Added lobby card spoof and lobby system messages (Misc > Lobby)
+* Improved triggerbot
+* Improved seeded checks for triggerbot
+* Improved engine prediction
+* Fixed slow walk with quantize on
+
 # Dec 6
 * Initial Release
