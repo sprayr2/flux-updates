@@ -44,6 +44,18 @@
 
 
 [ Counter-Strike 2 ]
+# Dec 12
+* Added a griefing tab in misc
+* Added block bot
+* Added use spam
+* Added self nade
+* Added steal name to the player list
+* Added team damage widget
+* Added vote revealer
+* Fixed ban revealer showing kicks as bans
+* Improved ban revealer
+* Fixed scope removal zoom sensitivity setting zoom_sensitivity_ratio to 0 permanently
+
 # Dec 11
 * Added pixel surf, head surf and rise bug
 * Added edge bug
