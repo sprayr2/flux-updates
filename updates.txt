@@ -44,6 +44,13 @@
 
 
 [ Counter-Strike 2 ]
+# Dec 14
+* Added magnet to triggerbot
+* Improved vaclive detections
+* Improved backtrack
+* Fixed mouse movement mismatch while scoped
+* Limited legitbot fov to 30 deg
+
 # Dec 12
 * Added a griefing tab in misc
 * Added block bot
